@@ -13,5 +13,5 @@ Start with the [research plan](research/RESEARCH_PLAN.md) for the scope, claim
 categories, methods, ethics, and initial sources. The linked
 [Anastasis repository case study](research/CASE_STUDY_ANASTASIS.md) assesses a
 related speculative source without treating it as scientific evidence. The
-[SOP](<SOP_ Human Resurrection Protocol.md>) is retained as the scenario under
+[SOP](SOP_%20Human%20Resurrection%20Protocol.md) is retained as the scenario under
 study, not as instructions.
