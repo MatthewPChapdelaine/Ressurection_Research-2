@@ -10,6 +10,8 @@ person's complete body, memories, identity, or subjective experience. No
 human/animal experimentation or medical use is proposed.
 
 Start with the [research plan](research/RESEARCH_PLAN.md) for the scope, claim
-categories, methods, ethics, and initial sources. The
+categories, methods, ethics, and initial sources. The linked
+[Anastasis repository case study](research/CASE_STUDY_ANASTASIS.md) assesses a
+related speculative source without treating it as scientific evidence. The
 [SOP](<SOP_ Human Resurrection Protocol.md>) is retained as the scenario under
 study, not as instructions.

@@ -37,6 +37,9 @@ It does not attempt to perform, enable, or validate human resurrection.
 4. What ethical and legal issues would arise in hypothetical copying,
    branching, and consent scenarios, without presuming that such scenarios are
    technically possible?
+5. How should the project evaluate detailed speculative protocols that use
+   scientific terminology or claim empirical validation without presenting
+   reproducible evidence?
 
 ## Claim classification
 
@@ -84,6 +87,9 @@ confirmation of the claim.
    reconstruction.
 6. **Review and revise.** Keep a dated change log for claim classifications
    when new evidence or a better operational definition changes the assessment.
+7. **Compare speculative source material.** Record provenance and review
+   selected source sections. Treat a repository's claims as claims to assess,
+   not as evidence for the underlying phenomenon.
 
 ## Initial evidence map
 
@@ -92,6 +98,7 @@ confirmation of the claim.
 | Dreaming and sleep | Reported dream experience and neural correlates during sleep | That consciousness wholly terminates every night, or that waking creates a numerically new person |
 | Human connectomics | Methods and aims for mapping structural and functional brain connectivity | A complete record of an individual's memories, identity, or subjective experience |
 | Personal identity | Arguments about psychological continuity and branching cases | An empirical test that determines metaphysical identity in every case |
+| Speculative spell protocol | How a modern fictional account frames identity, evidence, and ethics | Empirical validation of magical mechanisms or a usable resurrection procedure |
 
 ## Initial claim ledger
 
@@ -124,6 +131,14 @@ These are provisional classifications to guide review, not final conclusions.
 These are starting points, not a systematic or exhaustive review. Bibliographic
 details and relevance should be checked against the source before making
 substantive claims.
+
+### Comparative source
+
+The [Anastasis Working Nine (Sphere) repository](https://github.com/MatthewPChapdelaine/Ressurection_Spell_Research)
+is included as a primary source for analyzing contemporary speculative
+resurrection narratives, not as scientific evidence. See the
+[case study](CASE_STUDY_ANASTASIS.md) for the reviewed sections, claim
+classification, and limits of this review.
 
 ## Deliverables and completion criteria
 
