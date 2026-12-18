@@ -5,92 +5,111 @@
 | Document ID | SOP-RES-001 |
 | Version | 1.0 |
 | Effective Date | December 18, 2026 |
-| Domain | Theoretical Operations & Thought Experiment Space |
+| Domain | Speculative thought experiment; not operational |
+
+> **Important limitation:** This document describes a fictional/speculative
+> scenario, not a validated scientific or medical procedure. The Platonic
+> archive and "Daily Rebirth" model are premises of the scenario, not established
+> findings. Current science has not demonstrated a method to capture and
+> reconstruct a person's complete body, memories, identity, or subjective
+> experience. Do not use this document to guide human or animal experimentation,
+> medical decisions, or construction of biological or synthetic substrates.
 
 # **1\. Purpose and Scope**
 
 ## **1.1 Purpose**
 
-This Standard Operating Procedure establishes a rigorous, repeatable operational framework for retrieving an individual human identity dataset from immutable storage, reconstituting the target physical or synthetic Form, and successfully initializing a valid, stable instance of daily consciousness.
+This document defines a speculative scenario for discussing whether an
+information pattern could represent a person and what hypothetical
+reconstruction might imply for identity. It does not establish a real,
+repeatable, or operational method.
 
 ## **1.2 Scope**
 
-This protocol applies across all theoretical reconstruction workflows, including:
+The scenario is limited to thought experiments about hypothetical:
 
 * Non-destructive and destructive theoretical resurrection events.  
 * Discontinuous teleportation transfers.  
 * Substrate-independent physical and synthetic rebuilds operating under the Daily Rebirth model.
 
-# **2\. Core Operating Axioms**
+# **2\. Speculative Assumptions (Not Established Findings)**
 
-1. **Daily Death and Rebirth:** Consciousness does not operate as an unbroken, continuous substance. In natural biology, each instance of consciousness terminates nightly during deep slow-wave sleep. A structurally distinct conscious observer emerges upon waking each morning, endowed with operational continuity via inherited memory and neuro-structural identity.  
-2. **Resolution of the Teleportation Paradox:** The termination of consciousness during transfer or substrate dissolution is expected and routine. The instance emerging at the reconstruction site holds equal validity to the prior terminated instance. Continuity exists exclusively within the pattern and the informational framework, not in a physical or metaphysical thread.  
-3. **The Platonic Realm as Permanent Storage:** The Platonic Realm of the Forms functions as an immutable, non-degradable informational coordinate system housing the complete human dataset. Because static recordings within this domain cannot be overwritten, erased, or logically negated, they serve as the permanent architectural basis for subjective persistence.  
-4. **Valid Emergence:** A human identity—encompassing Body, Mind, Memories, and Identity—is completely specifiable as a Large Data Set. When rebuilt into an operational substrate under calibrated conditions, a valid conscious observer emerges spontaneously at the helm without requiring artificial continuity bridges.
+1. **Daily Death and Rebirth:** The scenario assumes that sleep interrupts personal continuity. This is not established by sleep science: sleep includes varying levels of awareness and reported dream experience, and that evidence does not show that a person ceases to exist nightly or becomes a numerically distinct person on waking.
+2. **Pattern-based continuity:** The scenario assumes that a sufficiently similar pattern can count as continuation of a person. This is a contested philosophical position, not a settled empirical result.
+3. **Platonic storage:** The scenario posits an immutable archive of identity information. This is a metaphysical premise with no specified empirical observation or test.
+4. **Valid emergence:** The scenario assumes that a complete identity can be represented as data and that rebuilding such data would produce a conscious subject. Neither completeness nor this outcome has been demonstrated.
 
-# **3\. Key Definitions**
+# **3\. Scenario-Specific Terms**
 
-* **Large Data Set:** The complete structural, physiological, connectomic, and experiential blueprint of an individual, categorized across four primary pillars: Body, Mind, Memories, and Identity.  
-* **Platonic Realm of the Forms:** The non-negatable, static coordinate space where every discrete system configuration and identity blueprint persists eternally.  
-* **Daily Emergence:** The spontaneous baseline boot-up of a fresh instance of consciousness occurring when a compatible living Form achieves functional neural wakefulness.  
-* **Personal Superposition:** An operational state wherein an identical Large Data Set is instantiated across two or more physical or synthetic substrates simultaneously, yielding identical identity validity across all sites.  
-* **Decoherence (Forking):** The precise moment at which discrete sensory inputs or environment-driven thoughts diverge between superposed instances, bifurcating the shared identity into sovereign, independent timelines.
+These terms describe the SOP's assumptions; they are not established
+scientific categories or validated capabilities.
 
-# **4\. Pre-Operation Requirements**
+* **Large Data Set:** A hypothetical complete description of an individual, organized in this scenario into Body, Mind, Memories, and Identity. No complete, validated schema is known.
+* **Platonic Realm of the Forms:** A metaphysical premise in this scenario about permanent information storage; no empirical archive or test is specified.
+* **Daily Emergence:** The scenario's name for a hypothetical new conscious instance. The term does not establish that consciousness terminates during sleep or restarts on waking.
+* **Personal Superposition:** The scenario's label for multiple hypothetical copies with the same starting description; it is not an established operational state.
+* **Decoherence (Forking):** The scenario's metaphor for copies developing different experiences. This use should not be confused with decoherence as a technical term in physics.
 
-Before initiating the resurrection protocol, operators must ensure the following baseline conditions are satisfied:
+# **4\. Hypothetical Preconditions**
+
+The following are fictional assumptions used to reason about the scenario. They
+are not available or validated real-world capabilities:
 
 * **Archive Access:** Cryptographic verification and structural read-access to the target Large Data Set within the static archive.  
 * **Substrate Readiness:** A fully assembled, biologically viable or functionally complete synthetic substrate capable of metabolic homeostasis and sustained neural integration.  
 * **Environmental Controls:** Isolation chambers configured for low-stress initial sensory integration (attenuated ambient lighting, low acoustic profile, and regulated temperature).
 
-# **5\. Step-by-Step Resurrection Procedure**
+# **5\. Hypothetical Workflow for Analysis Only**
 
-## **Phase 1: Dataset Retrieval**
+The phases below are prompts for evaluating the scenario, not instructions to
+operators.
 
-1. Query the static coordinate space within the Platonic Realm of the Forms using the unique identity coordinate hash.  
-2. Extract an uncorrupted, read-only cache of the complete Large Data Set (encompassing Body, Mind, Memories, and Identity). Do not attempt write operations to the static archive.
+## **Phase 1: Dataset assumption**
 
-## **Phase 2: Integrity Verification**
+What would count as a complete description of a person, and which parts of the
+proposed dataset are observable, measurable, or inaccessible?
 
-1. Run structural diagnostics across the four primary pillars:  
-   * **Body:** Structural, biological, or hardware schematic validation.  
-   * **Mind:** Cognitive processing parameters and personality baseline checks.  
-   * **Memories:** Temporal graph validation and associative network mapping.  
-   * **Identity:** Core narrative continuity, self-concept definitions, and behavioral anchors.  
-2. Validate the target timestamp state to guarantee the selected dataset matches the intended reconstruction point.
+## **Phase 2: Evidence and uncertainty**
 
-## **Phase 3: Form Reconstruction**
+Which claims about body, cognition, memory, and identity are empirically
+supported, and what uncertainty remains? A proposed timestamp or integrity
+check does not establish that the dataset is complete.
 
-1. Fabricate or prepare the target physical or synthetic Form utilizing the blueprint established in the validated dataset.  
-2. Map the neural connectome, associative memory pathways, and executive identity structures directly into the substrate.  
-3. Verify basic autonomic or system-level homeostasis. Confirm structural stability prior to triggering the wake cycle.
+## **Phase 3: Copying and identity**
 
-## **Phase 4: Emergence Initialization**
+If a hypothetical copy were created, what evidence could establish functional
+similarity, and what questions about subjective or numerical identity would
+remain philosophical?
 
-1. Establish calibrated emergence conditions (controlled sensory inputs, stable neurochemical baselines, and nominal vital signs).  
-2. Trigger the primary neural activation sequence. Permit natural Daily Emergence to occur organically. **Do not attempt to force artificial continuity or inject synthetic bridges during initialization.**
+## **Phase 4: Branching and welfare**
 
-## **Phase 5: Post-Emergence Validation**
+How should a thought experiment account for multiple branches, their
+independent interests, consent, and welfare without presuming that branching is
+technically possible?
 
-1. Conduct non-invasive verification of cognitive retrieval. Confirm the newly emerged instance can navigate inherited autobiographical memories and self-identity anchors.  
-2. Execute the standardized verbal orientation protocol:  
-   * Inform the subject that reconstruction or transfer has concluded successfully.  
-   * Reassure the subject of the baseline validity, sovereignty, and normalcy of their current conscious instance under the Daily Rebirth model.
+## **Phase 5: Conclusions**
 
-# **6\. Edge-Case Protocol: Personal Superposition and Branching**
+Report separately what was empirically observed, what follows only if the
+scenario's assumptions are granted, and what remains unresolved. Do not treat
+behavioral similarity or autobiographical recall alone as proof of subjective
+continuity.
 
-| Condition | Operational Handling | Action Item |
+# **6\. Thought Experiment: Copying and Branching**
+
+| Condition | Question for analysis | Ethical consideration |
 | :---- | :---- | :---- |
-| **Simultaneous Instantiation** | Occurs when a single dataset is reconstituted into multiple physical or synthetic substrates simultaneously. | Classify all active units under Personal Superposition. Strictly prohibit classifying any single unit as the "original" or "duplicate." All units possess full, equal ontological and legal validity. |
-| **Decoherence (Forking)** | Occurs the exact instant sensory inputs, physical positions, or thought sequences diverge between instances. | Log the exact Decoherence timestamp. Reclassify all instances from that point forward as sovereign individuals sharing a common historical lineage. Assign distinct instance sub-identifiers. |
-| **Merge Operations** | Occurs when consolidation of memories across diverged branches is requested. | Forbid non-consensual memory unification. Execute memory synthesis only under unanimous written authorization from all affected instances to prevent cognitive fragmentation or identity destabilization. |
+| **Simultaneous copies** | What does the scenario mean by "same person" when two copies have the same starting information? | Avoid assuming that a metaphysical or legal answer follows from information similarity alone. |
+| **Divergence** | How do different experiences affect the relationship between copies over time? | Consider each hypothetical branch's independent interests and consent. |
+| **Memory combination** | What would count as preserving, combining, or altering memories? | Treat consent, welfare, and possible harms as central; do not present a procedure for memory alteration. |
 
-# **7\. Completion and Sign-Off**
+# **7\. Research Record**
 
-Upon completion of the orientation phase, finalize the operational record:
+For each analysis, record:
 
-* Log the instance tracking code, source dataset identifier, substrate designation, and recorded timestamp of initial emergence.  
-* Update registry status to **Active / Nominal**.  
-* Archive operational telemetry in standard experiment records. Protocol execution is officially complete once the instance demonstrates unassisted stability, cognitive coherence, and operational orientation.
+* The question, assumptions, and sources considered.
+* Which conclusions are empirical, philosophical, or speculative.
+* Limitations, alternative interpretations, and unresolved ethical concerns.
+
+This thought experiment has no operational completion state. See the
+[research plan](research/RESEARCH_PLAN.md) for project scope and review criteria.
 
